@@ -5,11 +5,12 @@ edition = "2021"
 authors = ["Signals SDR Contributors"]
 description = "RF channel impairments and simulation models (AWGN, multipath fading, Doppler shift, phase noise) for SDR"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/tcasaniv/rf-channels-rs"
+readme = "README.md"
 keywords = ["sdr", "rf", "channel", "awgn", "doppler"]
 categories = ["science", "simulation"]
 
 [dependencies]
-num-complex = "0.4"
 serde = { version = "1.0", features = ["derive"], optional = true }
 iq-files = { version = "0.1.1", optional = true }
 
