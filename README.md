@@ -3,7 +3,7 @@
 [![Crates.io](https://img.shields.io/crates/v/rf-channels.svg)](https://crates.io/crates/rf-channels)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-Crate independiente en Rust para simular efectos y degradaciones de canal RF sobre señales I/Q complejas (`[f32]` entrelazado o complejos), permitiendo emular condiciones reales de transmisión por radio y satélite.
+Crate en Rust para simular efectos y degradaciones de canal RF sobre señales I/Q (`[f32]` entrelazado), permitiendo emular condiciones reales de transmisión por radio y satélite.
 
 ## Características
 

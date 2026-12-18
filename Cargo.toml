@@ -2,7 +2,7 @@
 name = "rf-channels"
 version = "0.1.0"
 edition = "2021"
-authors = ["Signals SDR Contributors"]
+authors = ["tcasaniv"]
 description = "RF channel impairments and simulation models (AWGN, multipath fading, Doppler shift, phase noise) for SDR"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/tcasaniv/rf-channels-rs"
